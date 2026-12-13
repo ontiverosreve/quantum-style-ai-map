@@ -61,3 +61,8 @@ Tell me what phase you're on.
 - [ ] 8 Teaching (LoRA + replay)
 
 Built Phase 1? Post it with **#PhaseOneChallenge**. Questions in Discussions. What do you think can be better?
+
+## Start in 60 seconds
+- ▶️ [Run Phase 1 in Colab](https://colab.research.google.com/github/ontiverosreve/quantum-style-ai-map/blob/main/phase1_tokenizer.ipynb)
+- ❓ [FAQ](https://ontiverosreve.github.io/quantum-style-ai-map/faq.html) · 📰 [Press kit](https://ontiverosreve.github.io/quantum-style-ai-map/press.html)
+- Variants: `PROMPT-nocode.txt` · `PROMPT-espanol.txt`

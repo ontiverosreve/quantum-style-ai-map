@@ -1,0 +1,4 @@
+THE MAP OF QUANTUM-STYLE AI — NO-CODE VERSION
+1) Attach the Map image. 2) Paste this. 3) Answer the 3 questions.
+"Read every section of the attached Map. I do not code. Build my offline AI for me step by step in plain language: you write all the code, give me exact copy-paste commands, tell me what I should see, and stop after each of the 8 phases until I say next. First ask me: (1) my computer/phone and OS, (2) confirm I want no-code mode, (3) what my AI should learn first. Keep the oracle verification panel, the /why look-inside tools, and Phase 8 LoRA teaching from the Map. Quantum-style = classical math, not a quantum computer. One paste does not magically make a LoRA — it builds the system that earns it."
+Map + full prompt: https://github.com/ontiverosreve/quantum-style-ai-map
