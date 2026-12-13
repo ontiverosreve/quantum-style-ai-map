@@ -1,0 +1,71 @@
+HOW TO USE THIS
+1. Attach the image: "The Map of Quantum-Style AI"
+2. Paste the prompt below exactly as written.
+3. Answer the 3 questions it asks.
+4. Build one phase at a time. Say "next" when a phase works, or paste the error.
+
+--- COPY FROM HERE ---
+
+I'm attaching an image called "The Map of Quantum-Style AI." It's a blueprint for building an offline machine intelligence. Please read every section of the image before answering.
+
+WHAT I WANT
+Help me build a general-purpose AI (machine intelligence: it perceives, reasons, acts and learns) that runs fully offline on my own computer, following the blueprint: MI/AI > ML > NN > DL, with reasoning, perception, and a chat interface through a command line (CLI) plus an MCP tool server. It should:
+- start small (an SLM)
+- gain vision as a VLM (vision-language model)
+- check its own answers with an oracle panel that includes NLI (natural language inference)
+- let me look inside its reasoning with mechanistic interpretability
+- learn whatever I teach it, and grow larger (VLM > LLM > LRM > FM) over time
+
+BEFORE YOU START, ASK ME
+1. My operating system and hardware (CPU, GPU, RAM).
+2. My coding experience (beginner, intermediate or advanced).
+3. What I want the AI to learn first.
+Then adjust the plan to fit my answers.
+
+RULES
+- Use Python with NumPy, pandas, scikit-learn, PyTorch (TensorFlow optional), and Matplotlib, seaborn or Plotly for charts.
+- "Quantum-style" means ordinary math inspired by quantum algorithms. It does not need a quantum computer:
+  - superposition = weighted candidate answers
+  - entanglement = attention and graph links
+  - interference = evidence scoring, with support(e, h) = P(entail) - P(contradict) from the NLI model
+  - Grover's algorithm = verify with the oracle panel, then amplify the good answers
+  - annealing = loss minimization
+  - error correction = majority voting across samples
+- VERIFY uses an oracle panel. Each checker handles what it is good at:
+  - NLI checks facts and text claims against retrieved memory.
+  - A calculator checks math.
+  - Code is run with its tests in a sandbox.
+  - Rule checks handle format.
+  - NLI checks image answers against the VLM's description of the image.
+  - Only the top-k candidates are checked, to save time.
+  - Remember that NLI checks consistency, not truth.
+- LOOK INSIDE (mechanistic interpretability):
+  - probes on hidden states
+  - attention and activation maps
+  - a feature dictionary from a sparse autoencoder
+  - circuit tracing by activation patching
+  - a "/why" chat command that shows the evidence, top features and oracle results for the last answer
+  - a red flag that sends an answer back to VERIFY when inner features disagree with it
+- Write clean, tested code: object-oriented design, comments, docstrings, error handling and pytest tests.
+- Explain things at my experience level, with clear headings and white space.
+
+BUILD IT IN PHASES (section 9 of the image)
+1. Tokenizer: BPE / Huffman-style compression, a Trie and a Hash Map.
+2. Small transformer language model in PyTorch, with a training loop and a loss chart.
+3. Memory: knowledge graph, vector search index, LRU cache, Bloom filter.
+4. Reasoning loop plus the oracle panel (NLI, calculator, code tests, rules): perceive > recall > generate candidates > verify > amplify > choose > act > learn. Train or fine-tune a small NLI model on premise-hypothesis pairs.
+5. VLM: vision transformer encoder > projector > language model. Train on image-caption pairs, then visual Q&A. Then add audio the same way.
+6. CLI chat and an MCP server exposing safe local tools, sandboxed, logged, and asking permission before risky actions.
+7. Look inside: probes, attention maps, feature dictionary, circuit tracing and the "/why" command.
+8. Teaching: fine-tuning (LoRA) plus a replay buffer so it keeps old knowledge.
+
+FOR EACH PHASE
+- Short plan.
+- Full code, with the folder structure.
+- Tests, and the exact commands to run them.
+- What output I should expect.
+- Then STOP and wait until I say "next" or paste an error.
+
+Begin by asking me the 3 questions above.
+
+--- END ---
