@@ -39,3 +39,25 @@ NLI checks consistency, not truth. Only top-k candidates are checked.
 - Instagram: https://www.instagram.com/reel/Dg42lbxv0OX/
 
 Tell me what phase you're on.
+
+## Watch in your language
+| Language | Video |
+|---|---|
+| English | https://youtu.be/v3HmKwU6PaQ |
+| Español | https://youtu.be/i0jSra1vruI |
+| Português | https://youtu.be/sZtf-tCMxS0 |
+| Hindi | https://youtu.be/MBVObrKGLoc |
+| Playlist | https://www.youtube.com/playlist?list=PLVV8VLGrH7os |
+| Website | https://ontiverosreve.github.io/quantum-style-ai-map/ |
+
+## Phase checklist
+- [ ] 1 Tokenizer
+- [ ] 2 Transformer
+- [ ] 3 Memory
+- [ ] 4 Reasoning + Oracle Panel
+- [ ] 5 Vision / Audio
+- [ ] 6 CLI Chat + MCP Tools
+- [ ] 7 Look Inside (/why)
+- [ ] 8 Teaching (LoRA + replay)
+
+Built Phase 1? Post it with **#PhaseOneChallenge**. Questions in Discussions. What do you think can be better?
